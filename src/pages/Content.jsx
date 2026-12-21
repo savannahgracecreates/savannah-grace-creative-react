@@ -1,6 +1,8 @@
 export default function Content() {
   return (
-    <>
+    <div className="Content">
+
+   
       <br/>
         <br/>
         <br/>
@@ -21,6 +23,6 @@ export default function Content() {
     <iframe className="responsive-reel-size" src="https://www.youtube.com/embed/2AB6YgKXujU" title="Always the caboose, and that’s ok - because I get to be here. #trackandfield #marathontraining" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
     <iframe className="responsive-reel-size" src="https://www.youtube.com/embed/a9ihgt_yjqE" title="Anyone else? The internet is forever 🥹" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
   </div>
-    </>
+  </div>
   );
 }

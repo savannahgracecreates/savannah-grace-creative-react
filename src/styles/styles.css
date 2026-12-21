@@ -86,6 +86,17 @@ p {
      footer .footer-sm {
        font-size: 10px;
      }
+
+     .Content {
+      margin: 100px auto 60px;
+      max-width: 1100px;
+      padding: 0 30px;
+    }
+    .Content .video-grid-2-columns,
+    .Content .video-grid-3-columns {
+      gap: 30px;
+      margin: 40px 0;
+    }
     
 .hero {
        background: var(--secondary-color);
@@ -232,7 +243,13 @@ p {
      .padded-image {
        padding: 30px; 
      }
-
+   
+      .Content {
+        margin-top: 80px;
+        padding: 0 15px;
+      }
+   
+  
 .content-container {
    padding: 160px 20px;
  }
