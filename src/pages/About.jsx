@@ -8,9 +8,11 @@ export default function About() {
               <div className="col-lg-6">
                 <div className="about-section-content">
                   <h1 className="mb-4">Get to know me</h1>
-                  <h3 className="mb-4">Why I'm Here...</h3>
+                  <h3 className="mb-4">So... why the website?</h3>
                   <p className="mb-5">
-                    Savannah Grace Creative started as a way for me to put all my creative talents together into a portfolio. In a world of niche industries, I love the flexibility to practice 'art' in its many forms.
+                    Savannah Grace Creative started as a way for me to put all my creative talents together into a portfolio. 
+                    In a world of niches and the push to make an extra dollar, I love the flexibility to practice 'art' in its many forms, just because.
+                    I keep this portfolio up to date now for my own enjoyment, and for the opportunities I don't even know about that this page may find.
                   </p>
                   <Link to="/#projects-guide" className="btn-branding">See my projects</Link>
                 </div>
@@ -21,11 +23,14 @@ export default function About() {
               <br/>
               <div>
                 <h3>
-                    Coastal Sunshine and Iced Espresso
+                What do we have in common?
                   </h3>
                   <p>
-                    What do we have in common? A South Carolina native and Charleston resident, I live for days when I can soak in rays of sunshine beside a blue-green coastline, with an iced coffee in my hand. Maybe it's basic, but can you fault a gal for that? Additionally, I'm a huge animal lover and spend my evenings playing with or walking my sweet pup. 
-            I wanted my brand to reflect my lifestyle. That's why you'll see vibrant and fun colors throughout my website and business.
+                    What do we have in common? A South Carolina native and Charleston resident, I live for days when I can soak in rays of sunshine 
+                    beside a blue-green coastline, with an iced coffee in my hand. Maybe it's basic, but can you fault me for that? Additionally, I'm a huge animal lover 
+                    and spend my evenings playing with or walking my sweet pup. I pride myself in being a multi-marathoner, and found a weird solace and joy in long distance running and 
+                    endurance sports. 
+            
                   </p>
               </div>
             </div>

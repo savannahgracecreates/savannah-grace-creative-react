@@ -10,11 +10,14 @@ export default function Home() {
         <br/>
 
         <h1>Savannah Grace Creative</h1>
-        <h2 className="mb-5">Art | Digital. Web Design. Wordsmithing. Prints. & More.</h2>
+        <h2 className="mb-5">Running towards a new future: creating a life I'm proud of.</h2>
         </div>
         <div>
             <p className="content">
-                Hey there, I’m Savannah Grace, owner of Savannah Grace Creative. As a lifelong artist, I offer a variety of creative solutions to meet your needs. From full suite brand design, web design, and digital marketing; to physical art pieces and print design, I closely listen to my client’s needs to bring a vision to reality. If you're in need of a creative solution, I just might be there right person for you!
+              I spent this last several years building and creating a life I'm proud of. That's what started 
+                Savannah Grace Creative. This is my portfolio of all my creative work: whether it be art, content, or web development. It would make my day for you to 
+                browse through the content of these pages and see all I've been working on. And maybe, 
+                if you're in need of a creative solution, then reach out - I just might be the right person for you!
             </p>
         </div>
       
