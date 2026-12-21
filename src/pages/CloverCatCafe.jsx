@@ -1,6 +1,6 @@
 export default function CloverCatCafe() {
   return (
-    <>
+    <div>
       <br/>
       <br/>
       <br/>
@@ -13,15 +13,37 @@ export default function CloverCatCafe() {
               <p className="mb-5">
                 Explore this case study for the WHY and HOW behind the project Savannah Grace Creative completed for this adoption center/coffee shop. This case study discusses logo and branding services provided within a two week period.
               </p>
-              <ul>
-                <li>Company: Clover Cat Cafe</li>
+              <h2>Project Overview</h2>
+              <p>
+
+Create a logo and deliverables for The Clover Cat Cafe. The Clover Cat Cafe is a whimsical coffee shop and adoption center where you can find your paw-fect cat & give them their fur-ever home. When you adopt your new friend, you get a free drink & a coffee mug to keep.
+Demographic: Coffee snobs & cat lovers of all ages</p>
+<h3>Suggested Deliverables:</h3>
+<ul>
+<li>
+Primary & Secondary Logo
+</li>
+<li>
+Adoption Folder (business cards & letterhead)
+</li><li>
+Free mug design
+</li>
+</ul>
+<h3>Design Guidelines</h3>
+<ul>
+<li>
+Color Palette: Considering use of an earthy light green, muted purple, burnt orange, and/or beige. These colors can evoke a feeling of comfort and warmth with an attitude of fun that we want patrons to feel at our coffee shop.
+</li><li>
+Whimsical and cottagecore aesthetic
+</li>
+<li>Company: Clover Cat Cafe</li>
                 <li>Industry: Food and Bev/Not-For-Profit Animal Adoption Agency</li>
                 <li>Services: Logo, Branding, Mock-up Deliverables (printed design)</li>
-              </ul>
+</ul>
             </div>
           </div>
         </div>
-      </div>
-    </>
+        </div>
+        </div>
   );
 }
