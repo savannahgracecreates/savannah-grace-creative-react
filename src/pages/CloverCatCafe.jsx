@@ -44,6 +44,31 @@ Whimsical and cottagecore aesthetic
           </div>
         </div>
         </div>
+        <div className="container">
+  <div className="row">
+    <div className="col-sm-6 mb-6">
+      <img src="/images/artfolder/cccsketches.png" className="img-fluid p-2 shadow rounded" alt="sketches during logo development for clover cat cafe"/>
+    </div>
+    <div className="col-sm-6 mb-6">
+      <img src="/images/artfolder/visionboardccc.png" className="img-fluid p-2 shadow rounded" alt=""/>
+    </div>
+    <div className="col-sm-4 mb-4">
+      <img src="/images/artfolder/visionboardccc2.png" className="img-fluid p-2 shadow rounded" alt="" />
+    </div>
+    <div className="col-sm-4 mb-4">
+        <img src="/images/artfolder/logomarkexplainccc.png" className="img-fluid p-2 shadow rounded" alt="" />
+      </div>
+      <div className="col-sm-4 mb-4">
+        <img src="/images/artfolder/logovariationsccc.png" className="img-fluid p-2 shadow rounded" alt="logo variations for Clover Cat Cafe" />
+      </div>
+    <div className="col-sm-12 mb-12">
+        <img src="/images/artfolder/mugsccc.png" className="img-fluid p-2 shadow rounded" alt="example mugs" />
+      </div>
+      <div className="col-sm-12 mb-12">
+        <img src="/images/artfolder/cardsccc.png" className="img-fluid p-2 shadow rounded" alt="business card examples" />
+      </div>
+  </div>
+      </div>
         </div>
   );
 }
