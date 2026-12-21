@@ -1,3 +1,285 @@
-/* ORIGINAL STYLESHEET GOES HERE.
-   Replace this file with your original styles/styles.css.
-   The original was not provided with the HTML files. */
+:root {
+   --branding-color: #910165;
+   --secondary-color: #CCD28D;
+   --third-color: #F5F0F0;
+   --fourth-color: #F09D51;
+   --heading-font-family: "Playfair Display", serif;
+   --default-font-family: "Poppins", sans-serif;
+}
+body {
+   margin-top: 100px;
+ }
+ img {
+   max-width: 400px;
+ }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+ color:black;
+ font-family: var(--heading-font-family);
+ font-weight: bold;
+}
+
+
+h1 {
+       font-family: var(--heading-font-family);
+   font-optical-sizing: auto;
+       font-weight: 600px;
+       font-style: normal;
+     }
+h2 {
+   font-family: var(--heading-font-family);
+       font-optical-sizing: auto;
+       font-weight: normal;
+       font-style: normal;
+}
+p {
+       font-family: var(--default-font-family);
+   font-weight: 400;
+       font-style: normal;
+     }
+
+
+     footer {
+       margin: 60px 0;
+     }
+     
+     footer .contact-box {
+       background: var(--secondary-color);
+       padding: 30px 120px;
+       border-radius: 10px;
+     }
+     
+     footer .contact-box p {
+       margin: 0;
+     }
+     
+     footer .email-link {
+       text-decoration: none;
+       color: black;
+       font-size: 24px;
+     }
+     
+     footer .email-link:hover {
+       color: var(--branding-color);
+     }
+     
+     footer .social-links a {
+       margin: 0 20px;
+       color: var(--branding-color);
+       background: var(--secondary-color);
+       padding: 10px 14px;
+       border-radius: 50%;
+       font-size: 18px;
+       transition: all 100ms ease-in-out;
+     }
+     
+     footer .social-links a:hover {
+       color: white;
+       background: var(--branding-color);
+     }
+     
+     footer .footer-sm {
+       font-size: 10px;
+     }
+    
+.hero {
+       background: var(--secondary-color);
+       text-align: center;
+       padding: 120px 20px;
+   }
+
+
+   .btn-branding {
+       background: var(--branding-color);
+       border-radius: 4px;
+       color: var(--third-color);
+       font-size: 18px;
+       line-height: 27px;
+       padding: 15px 30px 15px 30px;
+       text-decoration: none;
+     }
+     .navigation-links {
+       display: flex;
+       margin-top: 40px;
+       justify-content: center;
+     }
+     
+     .navigation-links a {
+       margin: 20px;
+     }
+     .nav-bar-logo {
+       max-width: 170px;
+     }
+     .navbar ul {
+       list-style: none;
+       padding: 0;
+       margin: 0;
+     }
+     .navbar > ul > li {
+       display: inline-block;
+       position: relative;
+     }
+     
+     .navbar .dropdown-menu li {
+       display: block;
+     }
+     .navbar .dropdown:hover .dropdown-menu {
+       display: block;
+     }
+     
+     .primary-link {
+       border-radius: 4px;
+       padding: 20px 15px;
+       text-decoration: none;
+       text-transform: capitalize;
+       background: var(--primary-color);
+       box-shadow: var(--box-shadow);
+       color: white;
+     }
+     
+     .secondary-link {
+       border-radius: 4px;
+       padding: 20px 15px;
+       text-decoration: none;
+       text-transform: capitalize;
+       color: var(--primary-color);
+       border: 1px solid var(--primary-color);
+     }
+     
+     .homepage-link {
+       color: var(--primary-color);
+       text-align: center;
+       display: block;
+     }
+     
+     .about-paragraphs {
+       margin: 30px 0;
+       padding: 0;
+     }
+     
+     .about-paragraphs p {
+       margin: 10px;
+       padding: 0;
+     }
+
+     .about-image {
+       size: 300px; 
+     }
+     
+     .email-link {
+       display: flex;
+       color: var(--fourth-color);
+       font-size: 18px;
+       text-decoration: none;
+     }
+     
+     .email-link:hover {
+       text-decoration: underline;
+     }
+   
+     @media (max-width: 576px) {
+       h1 {
+         font-size: 48px;
+         line-height: 1.5;
+       }
+     
+       h2 {
+         font-size: 32px;
+         text-align: center;
+       }
+     
+       p {
+         text-align: center;
+       }
+     
+       .project-link {
+         display: block;
+         text-align: center;
+         margin: 0 20px;
+       }
+       .video-grid-2-columns,
+       .video-grid-3-columns {
+         grid-template-columns: 1fr;
+       }
+     }
+     .about-section {
+       padding: 160px 20px;
+     }
+     
+     .about-section h1 {
+       font-size: 64px;
+       line-height: 80px;
+     }
+     
+     .about-section h2 {
+       font-size: 30px;
+       font-family: var(--default-font-family);
+     }
+     
+     .about-section-content {
+       margin: 30px;
+     }
+     .about-section {
+       text-align: center;
+       padding: 0;
+     }
+
+     .padded-image {
+       padding: 30px; 
+     }
+
+.content-container {
+   padding: 160px 20px;
+ }
+ 
+ .content h1 {
+   font-size: 64px;
+   line-height: 80px;
+ }
+ 
+ .content h2 {
+   font-size: 18px;
+   font-family: var(--default-font-family);
+ }
+ 
+ .content h3 {
+   font-size: 24px;
+   line-height: 1.5;
+ 
+   font-family: var(--default-font-family);
+ }
+ 
+ .content p {
+   font-size: 14px;
+ }
+ 
+ .content {
+   margin: 30px;
+ }
+
+
+ .video-grid-2-columns {
+   display: grid;
+   width: 100%;
+   grid-template-columns: 1fr 1fr;
+   grid-gap: 10px;}
+ 
+   .responsive-reel-size {
+     aspect-ratio: 9 / 16;
+     margin: 0 auto;
+     width: 100%; 
+   }
+ .video-grid-3-columns {
+   display: grid;
+   width: 100%;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-gap: 10px;
+ }
+ 
+
+
