@@ -13,7 +13,7 @@ export default function Design() {
             <div className="about-section-content">
               <h1 className="mb-4">Graphic Design</h1>
               <p className="mb-5">
-                Tired of AI-slop? Here you will find design craft only by human intelligence. This is design learned from books, lectures, and experience. Seeing is believing - review a few examples of my work to get a better idea of what I could do for you!
+                Tired of AI-slop? Here you will find design crafted only by human intelligence. This is design learned from books, lectures, and experience. 
               </p>
               <Link to="/design#design-portfolio" className="btn-branding">Samples</Link>
             </div>

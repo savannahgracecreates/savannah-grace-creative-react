@@ -298,5 +298,9 @@ p {
    grid-gap: 10px;
  }
  
-
+ul .bulletList {
+  padding-left: 1.2em; /* or 0 if using list-style-position: inside */
+  margin-left: 0;
+  text-align: left;
+}
 

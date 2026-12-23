@@ -1,8 +1,6 @@
 export default function Content() {
   return (
     <div className="Content">
-
-   
       <br/>
         <br/>
         <br/>
@@ -12,7 +10,7 @@ export default function Content() {
       <h1 className="mb-5">From Running New Lengths to Creating Content</h1>
       <p>
         When I took on a challenge to create a life that I was proud of by running a marathon, I never imagined that documenting my journey would've brought me an audience, supporters, and new opportunities. 
-        This is main source of creation these days, whether for me or for others!
+        This is main source of creation these days, whether for me or for others! I keep setting new goals and chasing them down, and I like to document and share this process.
       </p>
   <div className="video-grid-2-columns">
     <iframe className="responsive-reel-size" src="https://www.youtube.com/embed/I-gbqQYdyVk" title="Making weekend plans like…. #endurancetraining #triathlon" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>

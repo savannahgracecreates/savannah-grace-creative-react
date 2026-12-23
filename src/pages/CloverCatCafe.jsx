@@ -5,21 +5,21 @@ export default function CloverCatCafe() {
       <br/>
       <br/>
       <br/>
-      <div className="about-section container">
+      <div className="container">
         <div className="row">
-          <div className="col-lg-6">
-            <div className="about-section-content">
+          <div className="col-12">
+            <div>
               <h1 className="mb-4">Case Study: The Clover Cat Cafe</h1>
               <p className="mb-5">
                 Explore this case study for the WHY and HOW behind the project Savannah Grace Creative completed for this adoption center/coffee shop. This case study discusses logo and branding services provided within a two week period.
               </p>
-              <h2>Project Overview</h2>
+              <h3>Project Overview</h3>
               <p>
 
 Create a logo and deliverables for The Clover Cat Cafe. The Clover Cat Cafe is a whimsical coffee shop and adoption center where you can find your paw-fect cat & give them their fur-ever home. When you adopt your new friend, you get a free drink & a coffee mug to keep.
 Demographic: Coffee snobs & cat lovers of all ages</p>
 <h3>Suggested Deliverables:</h3>
-<ul>
+<ul className="bulletList">
 <li>
 Primary & Secondary Logo
 </li>
@@ -30,7 +30,7 @@ Free mug design
 </li>
 </ul>
 <h3>Design Guidelines</h3>
-<ul>
+<ul className="bulletList">
 <li>
 Color Palette: Considering use of an earthy light green, muted purple, burnt orange, and/or beige. These colors can evoke a feeling of comfort and warmth with an attitude of fun that we want patrons to feel at our coffee shop.
 </li><li>
@@ -45,26 +45,38 @@ Whimsical and cottagecore aesthetic
         </div>
         </div>
         <div className="container">
+          <h4>Brainstorming</h4>
+          <p>
+            I started by sketching out an idea in my sketch book while at the same time creating a visionboard to inspire my work. Eventually, I pulled the brands' colors from the vision board.
+          </p>
   <div className="row">
-    <div className="col-sm-6 mb-6">
+    <div className="col-12">
       <img src="/images/artfolder/cccsketches.png" className="img-fluid p-2 shadow rounded" alt="sketches during logo development for clover cat cafe"/>
     </div>
-    <div className="col-sm-6 mb-6">
+    <div className="col-6">
       <img src="/images/artfolder/visionboardccc.png" className="img-fluid p-2 shadow rounded" alt=""/>
     </div>
-    <div className="col-sm-4 mb-4">
+    <div className="col-6">
       <img src="/images/artfolder/visionboardccc2.png" className="img-fluid p-2 shadow rounded" alt="" />
     </div>
-    <div className="col-sm-4 mb-4">
+    <h4>Final Concept</h4>
+          <p>
+            For my final concept, I settled on a clover that included the cat and mug within it's leaves. The logo mark conveyed the cozy warmth I wanted people to associate with the cafe. 
+          </p>
+    <div className="col-sm-6">
         <img src="/images/artfolder/logomarkexplainccc.png" className="img-fluid p-2 shadow rounded" alt="" />
       </div>
-      <div className="col-sm-4 mb-4">
+      <div className="col-sm-6">
         <img src="/images/artfolder/logovariationsccc.png" className="img-fluid p-2 shadow rounded" alt="logo variations for Clover Cat Cafe" />
       </div>
-    <div className="col-sm-12 mb-12">
+      <h4>Assets</h4>
+          <p>
+           To finish the project, I included some mock-ups of merch as requested. Below are example mugs and business cards.
+          </p>
+    <div className="col-sm-6">
         <img src="/images/artfolder/mugsccc.png" className="img-fluid p-2 shadow rounded" alt="example mugs" />
       </div>
-      <div className="col-sm-12 mb-12">
+      <div className="col-sm-6">
         <img src="/images/artfolder/cardsccc.png" className="img-fluid p-2 shadow rounded" alt="business card examples" />
       </div>
   </div>

@@ -6,7 +6,7 @@ export default function Footer({ showWorkInquiry = true }) {
       {showWorkInquiry && <WorkInquiry />}
       <div className="d-flex justify-content-center mb-5">
         <p className="text-muted footer-sm">
-          This website was coded from scratch like grandma's biscuits by Savannah Grace. It is open-sourced on{" "}
+          This website was coded from scratch by Savannah Grace. It is open-sourced on{" "}
           <a href="https://github.com/savannahgracecreates" target="_blank" rel="noopener noreferrer">Github</a> and hosted on Netlify.
         </p>
       </div>
