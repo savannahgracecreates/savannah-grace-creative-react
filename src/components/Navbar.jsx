@@ -30,6 +30,10 @@ export default function Navbar() {
               <NavDropdown.Item as={NavLink} to="/design/clover-cat-cafe" onClick={closeMenu}>
                 Clover Cat Cafe
               </NavDropdown.Item>
+              <NavDropdown.Divider />
+              <NavDropdown.Item as={NavLink} to="/design/cooper-river-design" onClick={closeMenu}>
+                50th CRBR Design
+              </NavDropdown.Item>
             </NavDropdown>
             <Nav.Item as="li"><Nav.Link as={NavLink} to="/development" onClick={closeMenu}>Development</Nav.Link></Nav.Item>
             <Nav.Item as="li"><Nav.Link as={NavLink} to="/art" onClick={closeMenu}>Fine Art</Nav.Link></Nav.Item>

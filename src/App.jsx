@@ -10,6 +10,7 @@ import Development from "./pages/Development";
 import Art from "./pages/Art";
 import Contact from "./pages/Contact";
 import CloverCatCafe from "./pages/CloverCatCafe";
+import CooperRiverDesign from "./pages/CooperRiverDesign";
 
 const pages = [
   { path: "/", Component: Home, title: "Home | Savannah Grace Creative" },
@@ -17,6 +18,7 @@ const pages = [
   { path: "/content", Component: Content, title: "Content | Savannah Grace Creative", inquiry: false },
   { path: "/design", Component: Design, title: "Design | Savannah Grace Creative" },
   { path: "/design/clover-cat-cafe", Component: CloverCatCafe, title: "Clover Cat Cafe | Case Study" },
+  {path: "design/cooper-river-design", Component: CooperRiverDesign, title: "50th CRBR Design Concept"},
   { path: "/development", Component: Development, title: "Coding | Savannah Grace Creative" },
   { path: "/art", Component: Art, title: "Art | Savannah Grace Creative" },
   { path: "/contact", Component: Contact, title: "Contact | Savannah Grace Creative", inquiry: false },
