@@ -37,7 +37,7 @@ export default function Design() {
       <Link to="/design/clover-cat-cafe" aria-label="Read the Clover Cat Cafe case study"><img src="/images/Portfolio Headers/CloverCatCafe Portfolio.jpg" className="img-fluid p-2 shadow rounded" alt="Clover Cat Cafe design"/></Link>
     </div>
     <div className="col-sm-4 mb-4">
-      <Link to="/design/cooper-river-design" img src="/images/Portfolio Headers/weddingPortfolio.jpg" className="img-fluid p-2 shadow rounded" alt="wedding design portfolio"/>
+      <Link to="/design/cooper-river-design" img src="public/images/Portfolio Headers/CRBRPortfolio.png" className="img-fluid p-2 shadow rounded" alt="wedding design portfolio"/>
     </div>
     <div className="col-sm-4 mb-4">
       <img src="/images/Portfolio Headers/Evolve3D portfolio.jpg" className="img-fluid p-2 shadow rounded" alt="Evolve 3D portfolio" />
