@@ -33,7 +33,7 @@ export default function Home() {
           <div className="col-sm-6">
             <h2 className="mb-3">Graphic Design</h2>
             <p className="desc-paragraphs">
-              Design can make or break the success of a business, project, or event. With experience in all things design, we build beautiful solutions that yield positive results.
+            I love designing! Choose me for human-centered designs completely made by hand, with thought and intentionality. 
             </p>
             <div className="mt-5">
               <Link to="/design" className="btn-branding" title="SGC Graphic Design">Design Portfolio</Link>
@@ -44,7 +44,7 @@ export default function Home() {
           <div className="col-sm-6">
             <h2 className="mb-3">Development</h2>
             <p className="desc-paragraphs">
-              We are always up to the challenge to create beautiful and functional websites and applications. Check out some of our previous projects!
+              Just like this website - I enjoy building beautiful, functional websites and applications. Check out some of my previous projects!
             </p>
             <div className="mt-5">
               <Link to="/development" className="btn-branding" title="development">Development Portfolio</Link>
@@ -66,7 +66,6 @@ export default function Home() {
             <h2 className="mb-3">Fine Art</h2>
             <p className="desc-paragraphs">
                 I am open to inquiries about miscellaneous artistic services I may be able to provide for you. Browse my past commissions, my paintings, my writings, and photography. 
-                I've also completed many projects with Epoxy Resin, Vinyl, Fabric, and more.
             </p>
             <div className="mt-5">
               <Link to="/art" className="btn-branding" title="Savannah Grace Weather App">Art Portfolio</Link>
