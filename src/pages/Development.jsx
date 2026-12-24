@@ -24,7 +24,7 @@ export default function Development() {
             <h2 className="mb-3">Dictionary app</h2>
             <p className="desc-paragraphs">
               I created this app as part of the SheCodes curriculum. This functional dictionary provides definitions, synonyms, examples and images. <em>This project was swiftly coded without "dark-mode" in mind. The user will need to have light-mode enabled in their browser for the best experience.</em> </p>
-            <div className="mt-5">
+            <div className="mt-5 text-center text-md-start">
               <a href="https://dictionary-savvy.netlify.app/" className="btn-branding" title="Savannah Grace Dictionary App">Launch Dictionary App</a>
             </div>
           </div>
@@ -36,7 +36,7 @@ export default function Development() {
               This responsive website showcases the best Charleston Coffee Shops as well as my ability to build responsive websites with maps and Instagram integrations. 
               <em>This project is computer use AND mobile friendly.</em> 
             </p>
-            <div className="mt-5">
+            <div className="mt-5 text-center text-md-start">
               <a href="https://chs-coffee.netlify.app/" className="btn-branding" target="_blank" rel="noopener noreferrer" title="Visit Site">Visit Site</a>
             </div>
           </div>
@@ -52,13 +52,14 @@ export default function Development() {
             <img src="/images/savcoding.jpeg" className="img-fluid rounded" alt="Savannah Grace coding on laptop" title="Savannah Grace coding on laptop"/>
           </div>
       </div>
+      </div>
           <div className="col-sm-6">
             <h2 className="mb-3">Daily Meal Plan Generator</h2>
             <p className="desc-paragraphs">
               The AI Add-On Project was easy to follow. I created a meal plan generator because I like to track macros myself, but I have food allergies and it can be difficult to think of meal ideas. I feel confident about implementing LLM AI into my next project if needed. 
               <em>This project is optimized for computer use and is not mobile friendly.</em> 
             </p>
-            <div className="mt-5">
+            <div className="mt-5 text-center text-md-start">
               <a href="https://ss-aimealplangen.netlify.app/" className="btn-branding" target="_blank" rel="noopener noreferrer" title="meal plan app">Launch AI Meal Plan App</a>
             </div>
           </div>
@@ -69,7 +70,7 @@ export default function Development() {
             <p className="desc-paragraphs">
               What time is it in Mexico City? Well, now you know with the world clock app! Featuring a fun and electric design - just because! <em>This project is optimized for computer use and is not mobile friendly.</em> 
             </p>
-            <div className="mt-5">
+            <div className="mt-5 text-center text-md-start">
               <a href="https://worldclocksavannahy.netlify.app" className="btn-branding" target="_blank" rel="noopener noreferrer" title="World Clock App">Launch World Clock App</a>
             </div>
           </div>
@@ -89,12 +90,11 @@ export default function Development() {
             <h2 className="mb-3">Weather app</h2>
             <p className="desc-paragraphs">
               I created this app as part of the SheCodes curriculum. Please give it a try to see how it works for you! <em>This project is optimized for computer use and is not mobile friendly.</em> </p>
-            <div className="mt-5">
+            <div className="mt-5 text-center text-md-start">
               <a href="https://savgy-weather.netlify.app/" className="btn-branding" title="Savannah Grace Weather App">Launch Weather App</a>
             </div>
           </div>
         </div>
-      </div>
     </>
   );
 }

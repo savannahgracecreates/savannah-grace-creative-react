@@ -1,8 +1,10 @@
 :root {
-   --branding-color: #910165;
-   --secondary-color: #CCD28D;
+   --branding-color: #A61F38;
+   --secondary-color: #D3D93B;
    --third-color: #F5F0F0;
-   --fourth-color: #F09D51;
+   --fourth-color: #F27405;
+   --fifth-color: #04C5B0;
+   --sixth-color: #F2295F;
    --heading-font-family: "Playfair Display", serif;
    --default-font-family: "Poppins", sans-serif;
 }
@@ -148,7 +150,7 @@ p {
        padding: 20px 15px;
        text-decoration: none;
        text-transform: capitalize;
-       background: var(--primary-color);
+       background: var(--branding-color);
        box-shadow: var(--box-shadow);
        color: white;
      }
@@ -158,15 +160,115 @@ p {
        padding: 20px 15px;
        text-decoration: none;
        text-transform: capitalize;
-       color: var(--primary-color);
-       border: 1px solid var(--primary-color);
+       color: var(--branding-color);
+       border: 1px solid var(--branding-color);
      }
      
      .homepage-link {
-       color: var(--primary-color);
+       color: var(--branding-color);
        text-align: center;
        display: block;
      }
+     .category-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      margin: 40px auto 70px;
+    }
+    .category-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      padding: 32px;
+      min-height: 280px;
+      border-radius: 18px;
+      text-decoration: none;
+      transition: transform 0.25s ease,
+                  box-shadow 0.25s ease;
+    }
+    
+    .category-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+      color: inherit;
+    }
+    
+    .category-card > i {
+      font-size: 38px;
+      margin-bottom: 24px;
+    }
+    
+    .category-card h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 30px;
+      font-weight: 600;
+      color: inherit;
+      margin: 0 0 12px;
+    }
+    
+    .category-card p {
+      font-family: "Poppins", sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: inherit;
+      margin: 0 0 24px;
+    }
+    
+    .category-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      margin-top: auto;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    
+    .category-card:focus-visible {
+      outline: 3px solid var(--branding-color);
+      outline-offset: 4px;
+    }
+    .design-card {
+      background-color: var(--fourth-color);
+      color: #0f1a35;
+    }
+    
+    .development-card {
+      background-color: var(--fifth-color);
+      color: #0f1a35;
+    }
+    
+    .art-card {
+      background-color: var(--sixth-color);
+      color: #0f1a35;
+    }
+    
+    .content-card {
+      background-color: var(--secondary-color);
+      color: #0f1a35;
+    }
+    
+    .category-card:hover {
+      color: inherit;
+    }
+    
+    .design-card:hover {
+      color: var(--third-color);
+    }
+    
+    .development-card:hover {
+      color: var(--third-color);
+    }
+    
+    .art-card:hover {
+      color: var(--third-color);
+    }
+    
+    .content-card:hover {
+      color: var(--third-color);
+    }
      
      .about-paragraphs {
        margin: 30px 0;
@@ -207,6 +309,25 @@ p {
        p {
          text-align: center;
        }
+       @media (max-width: 576px) {
+        h2 {
+          margin: 30px;
+        }
+        .category-grid {
+          grid-template-columns: 1fr;
+          gap: 16px;
+          margin: 25px auto 40px;
+        }
+      
+        .category-card {
+          min-height: 220px;
+          padding: 24px;
+        }
+      
+        .category-card h2 {
+          font-size: 26px;
+        }
+      }
      
        .project-link {
          display: block;
@@ -243,6 +364,7 @@ p {
      .padded-image {
        padding: 30px; 
      }
+     
    
       .Content {
         margin-top: 80px;
@@ -299,7 +421,7 @@ p {
  }
  
 ul .bulletList {
-  padding-left: 1.2em; /* or 0 if using list-style-position: inside */
+  padding-left: 1.2em; 
   margin-left: 0;
   text-align: left;
 }
