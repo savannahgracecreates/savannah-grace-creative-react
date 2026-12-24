@@ -88,9 +88,12 @@ export default function Development() {
           <div className="col-sm-6">
             <h2 className="mb-3">Weather app</h2>
             <p className="desc-paragraphs">
-              I created this app as part of the SheCodes curriculum. Please give it a try to see how it works for you! <em>This project is optimized for computer use and is not mobile friendly.</em> </p>
+              I created this app as part of the SheCodes curriculum. Please give it a try to see how it works for you! Check out the React Weather App for another build example!<em>This project is optimized for computer use and is not mobile friendly.</em> </p>
             <div className="mt-5 text-center text-md-start">
               <a href="https://savgy-weather.netlify.app/" className="btn-branding" title="Savannah Grace Weather App">Launch Weather App</a>
+            </div>
+            <div className="mt-5 text-center text-md-start">
+              <a href="https://ss-weather-app-2026.netlify.app/" className="btn-branding" title="React Weather App">Launch React Weather App</a>
             </div>
           </div>
         </div>
