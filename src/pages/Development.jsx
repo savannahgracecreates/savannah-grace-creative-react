@@ -52,7 +52,6 @@ export default function Development() {
             <img src="/images/savcoding.jpeg" className="img-fluid rounded" alt="Savannah Grace coding on laptop" title="Savannah Grace coding on laptop"/>
           </div>
       </div>
-      </div>
           <div className="col-sm-6">
             <h2 className="mb-3">Daily Meal Plan Generator</h2>
             <p className="desc-paragraphs">
@@ -95,6 +94,7 @@ export default function Development() {
             </div>
           </div>
         </div>
+      </div>
     </>
   );
 }
