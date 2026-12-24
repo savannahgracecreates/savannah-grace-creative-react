@@ -14,10 +14,42 @@ export default function Development() {
 
     <br/>
     <div className="container">
+    <div className="row mt-5">
+          <div className="col-sm-6">
+              <div className="d-none d-lg-block">
+                  <img src="/images/dictionaryapp.png" className="img-fluid rounded" title="Dictionary App Savannah Grace Creative" alt="Dictionary App Savannah Grace Creative"/>
+                </div>
+          </div>
+          <div className="col-sm-6">
+            <h2 className="mb-3">Dictionary app</h2>
+            <p className="desc-paragraphs">
+              I created this app as part of the SheCodes curriculum. This functional dictionary provides definitions, synonyms, examples and images. <em>This project was swiftly coded without "dark-mode" in mind. The user will need to have light-mode enabled in their browser for the best experience.</em> </p>
+            <div className="mt-5">
+              <a href="https://dictionary-savvy.netlify.app/" className="btn-branding" title="Savannah Grace Dictionary App">Launch Dictionary App</a>
+            </div>
+          </div>
+        </div>
+        <div className="row mt-5">
+          <div className="col-sm-6">
+            <h2 className="mb-3">Charleston Coffee Scene</h2>
+            <p className="desc-paragraphs">
+              This responsive website showcases the best Charleston Coffee Shops as well as my ability to build responsive websites with maps and Instagram integrations. 
+              <em>This project is computer use AND mobile friendly.</em> 
+            </p>
+            <div className="mt-5">
+              <a href="https://chs-coffee.netlify.app/" className="btn-branding" target="_blank" rel="noopener noreferrer" title="Visit Site">Visit Site</a>
+            </div>
+          </div>
+          <div className="col-sm-6">
+              <div className="d-none d-lg-block">
+                  <img src="/images/coffeesite.png" className="img-fluid rounded" title="Screen View of the Coffee Website" alt="Screen View of the Coffee Website"/>
+                </div>
+          </div>
+        </div>
         <div className="row">
           <div className="col-sm-6">
               <div className="d-none d-lg-block">
-            <img src="/images/savcoding.jpeg" className="img-fluid rounded" alt="Savannah Grace coding on laptop" title="avannah Grace coding on laptop"/>
+            <img src="/images/savcoding.jpeg" className="img-fluid rounded" alt="Savannah Grace coding on laptop" title="Savannah Grace coding on laptop"/>
           </div>
       </div>
           <div className="col-sm-6">
